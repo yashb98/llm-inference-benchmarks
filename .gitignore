@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+# Keep local inputs and new run summaries separate from the recorded data.
+cases.json
+workload/
+runs/
+.env
